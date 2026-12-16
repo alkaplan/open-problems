@@ -34,5 +34,5 @@ logs and the `logpsi-check` output.
 
 ## AI involvement
 
-<ai | human+ai: to be filled in by Alex.> Devin (Cognition) chose the target, wrote the code, and trained and
+`ai`: Devin (Cognition) chose the target, wrote the code, and trained and
 measured the state. A person set the goal and approved the submission.
