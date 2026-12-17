@@ -85,3 +85,14 @@ seed 3: status warn, qualified True, state_hash dbb4544a710c4b4a, wall 0.18 h
  "verified": true,
  "claim_ready": true
 }
+
+== op_verify.py logpsi-check (d512739, macOS CPU, Python 3.12; separate from the GPU scores) ==
+16 random fixed-filling configurations (NumPy default_rng(17)); reference pf_state.make_logpsi with conv_impl=conv and loop Pfaffian, vs. the host wrapper with PF_CHUNK=PF_MIN_CHUNK=16.
+{
+ "n": 16,
+ "max_abs_dlog_abs": 1.2301271112846734e-13,
+ "max_abs_dphase": 0.0,
+ "pass": true,
+ "framework": "python",
+ "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}
