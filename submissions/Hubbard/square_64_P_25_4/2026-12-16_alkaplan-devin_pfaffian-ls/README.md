@@ -24,13 +24,13 @@ Two runs of the QMBL verifier (`op_verify.py score`, v1.13, commit d512739), 131
 each, state_hash `2befe0c159cdf938` (for a jax state the hash covers the parameters only, so a run through
 `qmbl_state.py` gives the same hash):
 
-- seed 1, first sampler (64 chains, 256 burn-in sweeps): -1.13073625(2.20e-5)/site, 2.82 h, qualified, warn (tails)
-- seed 2, `--second` (128 chains, 256 burn-in sweeps): -1.13073820(2.26e-5)/site, 2.76 h, qualified, warn (tails)
+- seed 1, first sampler (64 chains, 256 requested burn-in sweeps): -1.13073625(2.20e-5)/site, 2.82 h, qualified, warn (tails)
+- seed 2, `--second` (128 chains, 256 requested burn-in sweeps): -1.13073820(2.26e-5)/site, 2.76 h, qualified, warn (tails)
 - `combine`: -1.13073720(1.58e-5)/site, verified, claim_ready, new_record; the seeds agree to 0.06 sigma
 
 sigma is the verifier's autocorrelation-corrected error. Both seeds warn on `tails` (Hill tail index 3.00 and 2.81,
-the gate passes above 3 and never fails); every other gate passes. The combined value is 0.000228/site below the
-VAFQMC row -1.13048(8), 2.8 sigma including that row's error. The projected FN-GFMC row lies above this energy, so
+the gate passes above 3 and never fails); every other gate passes. The combined value is 0.000257/site below the
+VAFQMC row -1.13048(8), 3.15 sigma including that row's error. The projected FN-GFMC row lies above this energy, so
 the second measurement used `--second`. `logpsi-check` passed (max |d log|psi|| 2.1e-11 over 48 configurations,
 against code the scored path does not use), also through `qmbl_state.py` inside maintainer/jail.sh. The verifier
 output is in `log.txt`.
