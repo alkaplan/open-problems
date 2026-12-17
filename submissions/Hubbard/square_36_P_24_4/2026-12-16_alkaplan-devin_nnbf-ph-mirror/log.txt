@@ -81,3 +81,14 @@ seed 24: status pass, qualified True, state_hash 9437013a343bdf40, wall 0.81 h
  "verified": true,
  "claim_ready": true
 }
+
+== op_verify.py logpsi-check (d512739, macOS CPU, Python 3.12; separate from the GPU scores) ==
+Particle-hole transform of the 16 reference configurations and amplitudes in state/logpsi_configs.npz, including sublattice parity.
+{
+ "n": 16,
+ "max_abs_dlog_abs": 7.105427357601002e-15,
+ "max_abs_dphase": 1.232595164407831e-31,
+ "pass": true,
+ "framework": "flax",
+ "isolation": "child process without namespaces (QMBL_CHILD_SANDBOX=0)"
+}

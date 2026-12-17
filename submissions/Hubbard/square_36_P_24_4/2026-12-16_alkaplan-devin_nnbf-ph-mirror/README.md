@@ -6,7 +6,7 @@ Hubbard model onto the 12 + 12 one: hopping is unchanged and `U n_up n_dn -> U n
 `psi'(y) = s(1-y) psi(1-y)`, with `s(x) = (-1)^(sum of x coordinates over occupied orbitals)` in the verifier's
 ordering (spin-orbital a = sigma*36 + i, site i = x*6 + y).
 
-`ph_state.py:build_model` wraps this repository's verified `Hubbard/square_36_P_12_4` state (`state/`,
+`ph_state.py:build_model` wraps this repository's locally scored `Hubbard/square_36_P_12_4` state (`state/`,
 state_hash `9437013a343bdf40`): `base_state.py` is a byte-identical copy of `state/state.py`, and
 `state_ph.msgpack` holds `state/state.msgpack`'s parameters nested under the mirror's `base` submodule (written
 by `check_ph.py`, which also checks `E_loc'(1-x) - E_loc(x) = 48` on sample configurations). Framework flax; no
