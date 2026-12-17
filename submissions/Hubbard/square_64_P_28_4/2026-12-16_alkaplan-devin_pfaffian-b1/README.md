@@ -22,8 +22,8 @@ Two runs of the QMBL verifier (`op_verify.py score`, v1.12, commit 922cbd9), 131
 each, state_hash `3e48411b9884eeea` (the hash covers `ls_host.py` and `state.npz`; a run through `qmbl_state.py`
 hashes that file instead):
 
-- seed 1, first sampler (64 chains, 256 burn-in sweeps): -1.01431663(5.09e-5)/site, 2.00 h, qualified, warn (tails)
-- seed 2, `--second` (128 chains, 256 burn-in sweeps): -1.01430944(5.47e-5)/site, 1.98 h, qualified, warn (tails)
+- seed 1, first sampler (64 chains, 256 requested burn-in sweeps): -1.01431663(5.09e-5)/site, 2.00 h, qualified, warn (tails)
+- seed 2, `--second` (128 chains, 256 requested burn-in sweeps): -1.01430944(5.47e-5)/site, 1.98 h, qualified, warn (tails)
 - `combine`: -1.01431330(3.73e-5)/site, verified, claim_ready, new_record; the seeds agree to 0.10 sigma
 
 sigma is the verifier's autocorrelation-corrected error. Both seeds warn on `tails` (Hill tail index 2.41 and 2.77,
